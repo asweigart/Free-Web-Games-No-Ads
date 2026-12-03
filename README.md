@@ -21,6 +21,7 @@ Individual Games
 | [Tak](Playtak.com) | Original abstract strategy game, [instructions](https://ustak.org/play-beautiful-game-tak/) | James Ernest of Cheapass Games | | |
 | [Prime Sweeper](https://vole.wtf/primesweeper/) | Minesweeper but you must avoid prime numbers. | | | |
 | [TacTicToe](https://tactictoe.io/) | 3D tic tac toe with a push mechanic. | | | |
+| [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) | 3D railway bridge physics and train load-test puzzle game (55 levels, custom editor, daily level). | [Ant Games](https://antgames.ai/) | | |
 
 
 Game Collections
