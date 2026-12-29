@@ -21,6 +21,7 @@ Individual Games
 | [Tak](Playtak.com) | Original abstract strategy game, [instructions](https://ustak.org/play-beautiful-game-tak/) | James Ernest of Cheapass Games | | |
 | [Prime Sweeper](https://vole.wtf/primesweeper/) | Minesweeper but you must avoid prime numbers. | | | |
 | [TacTicToe](https://tactictoe.io/) | 3D tic tac toe with a push mechanic. | | | |
+| [Eyebrow Simulator Game](https://eyebrowsimulatorgame.com/) | Ad-free HTML5 Canvas ASMR eyebrow shaping studio with 4 tactile tools, Web Audio sound effects, and local browser photo brow try-on | Eyebrow Simulator Game | | |
 
 
 Game Collections
